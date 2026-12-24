@@ -1,0 +1,10 @@
+# Ejecutables: archivos sin extensión (los que crean gcc/g++ y Ctrl+Alt+N)
+*
+!*/
+!*.*
+!Makefile
+
+# Compilados con make y archivos intermedios
+bin/
+*.o
+*.out
